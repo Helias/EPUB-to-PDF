@@ -25,7 +25,7 @@ sudo apt install python3 python3-pip calibre
 To install the python-telegram-bot framework you can use `pip` the python package manager:
 
 ```bash
-pip3 install python-telegram-bot
+pip3 install python-telegram-bot==13.11
 ```
 
 ### Configure

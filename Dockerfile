@@ -4,7 +4,7 @@ WORKDIR /epub_to_pdf
 
 RUN apt-get -y update \
     && apt -y install python3-pip
-RUN python3 -m pip install python-telegram-bot
+RUN python3 -m pip install python-telegram-bot==13.11
 
 COPY . .
 
