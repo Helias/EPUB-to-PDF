@@ -8,6 +8,8 @@ Telegram bot EPUB to PDF converter, this bot is available on Telegram with the f
 
 Just contact the Telegram bot [@epub_to_pdf_bot](https://t.me/epub_to_pdf_bot) and send a file.epub, you will receive back a file.pdf.
 
+Books are converted one at a time, in the order they arrive. A conversion that takes more than 15 minutes is stopped.
+
 ## Local installation (development)
 
 ### Requirements
